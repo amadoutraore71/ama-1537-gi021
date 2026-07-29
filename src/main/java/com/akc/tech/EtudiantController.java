@@ -15,7 +15,8 @@ private final EtudiantService service;
 @GetMapping("/")
 
 	public String accueil(Model model) {
-	model.addAllAttributes(service.listeEtudiants());
+	//model.addAllAttributes(service.listeEtudiants());
+	model.addAttribute("liste", service.listeEtudiants());
 	return "index";
 }
 }
