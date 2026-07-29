@@ -15,6 +15,9 @@ private String prenom;
 private String lieu;
 private String classe;
 private String filiere;
+	//il fallait ajouter un constructeur vide
+public Etudiant() {
+}
 public Etudiant(Integer id, String nom, String prenom, String lieu, String classe, String filiere) {
 	super();
 	this.id = id;
