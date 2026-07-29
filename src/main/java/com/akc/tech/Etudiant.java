@@ -24,6 +24,9 @@ public Etudiant(Integer id, String nom, String prenom, String lieu, String class
 	this.classe = classe;
 	this.filiere = filiere;
 }
+	//il fallait ajouter un constructeur vide
+	public Etudiant() {
+	}
 public Integer getId() {
 	return id;
 }
